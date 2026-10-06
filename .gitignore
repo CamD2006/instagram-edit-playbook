@@ -1,0 +1,24 @@
+# media, references and measurements never go in this repo
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.webm
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.raw
+*.f32
+work/
+out/
+ref/
+assets/
+.venv*
+__pycache__/
+*.pyc
+.DS_Store
+# credentials and machine config
+*.conf
+.env

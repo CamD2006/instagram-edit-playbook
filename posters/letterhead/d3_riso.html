@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>D3 Riso</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Archivo:wdth,wght@62..125,100..900&display=block" rel="stylesheet"><link rel="stylesheet" href="study.css">
+<style>
+.p { background: var(--cream); color: var(--ink); }
+.field { left: 0; top: 0; width: 1350px; height: 1176px; background: var(--orange); overflow: hidden; }
+.field img { position: absolute; left: 268px; top: 70px; height: 1290px; }
+.crest { left: 84px; top: 84px; width: 104px; }
+.tr { right: 84px; top: 84px; text-align: right; }
+.h { left: 80px; top: 1232px; }
+.h div + div { margin-top: 4px; }
+.r { left: 84px; right: 84px; top: 1462px; background: var(--ink); }
+.b { left: 84px; top: 1494px; width: 700px; font-size: 25px; line-height: 1.4; }
+.cta { right: 84px; top: 1494px; text-align: right; }
+.cta .o { font-family: Archivo; font-stretch: 112%; font-weight: 800; font-size: 26px; letter-spacing: .03em; color: var(--orange); }
+.grain { mix-blend-mode: multiply; opacity: .28; }
+</style></head><body><div class="p">
+<div class="a field"><img src="art/antinous_ink.png"></div>
+<img class="a crest" src="art/crest.png">
+<div class="a tr label">Press Release<br>October 4, 2026</div>
+<div class="a h cond"><div><span id="fitline" data-fit="1190">Florida College Republicans</span></div><div><span class="same">launches state federation</span></div></div>
+<div class="rule r"></div>
+<div class="a b body">Chartered by the Republican Party of Florida and part of College Republicans of America. New chapters are forming now.</div>
+<div class="a cta"><div class="o">flcollegegop.com</div><div class="label" style="margin-top:10px">flcollegegop@gmail.com</div></div>
+<div class="grain"></div><div class="gridov"></div>
+</div><script src="fit.js"></script><script>if(location.hash=="#grid")document.body.classList.add("g")</script>
+<script>document.fonts.ready.then(function(){setTimeout(function(){var f=document.getElementById('fitline').style.fontSize;document.querySelectorAll('.same').forEach(function(e){e.style.fontSize=f})},60)});</script>
+</body></html>

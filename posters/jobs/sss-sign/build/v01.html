@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+body{margin:0;width:2000px;height:3000px;overflow:hidden;background:#f4eedf}
+.b{position:absolute;left:0;width:2000px;height:1000px;display:flex;align-items:center;justify-content:center}
+.b span{font-family:'Anton';line-height:.86;white-space:nowrap;display:inline-block;transform-origin:center;letter-spacing:4px}
+#a{top:0;background:#f4eedf;color:#111}
+#b{top:1000px;background:#111;color:#f4eedf}
+#c{top:2000px;background:#c8102e;color:#f4eedf}
+.rule{position:absolute;left:120px;width:1760px;height:18px}
+</style></head><body>
+<div class="b" id="a"><span>SAFETY</span></div>
+<div class="b" id="b"><span>SECURITY</span></div>
+<div class="b" id="c"><span>SOBRIETY</span></div>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('.b span').forEach(s=>{
+ s.style.fontSize='800px';const r=s.getBoundingClientRect();
+ const k=Math.min(1760/r.width,1);s.style.fontSize=(800*k)+'px';
+ const r2=s.getBoundingClientRect();s.style.transform=`scale(${1760/r2.width},${Math.min(1.35, 820/r2.height*1.05)})`;
+});});
+</script></body></html>

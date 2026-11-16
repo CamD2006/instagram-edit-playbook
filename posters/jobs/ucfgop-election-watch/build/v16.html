@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--paper:#f3eee2;--blue:#0078BF;--red:#F15060}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper)}
+.grid{position:absolute;left:52px;right:52px;top:262px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px 18px;mix-blend-mode:multiply}
+.cell{height:272px;overflow:hidden;position:relative}
+.cell img{width:112%;margin-left:-6%;display:block}
+.cell span{position:absolute;left:0;bottom:0;font-family:'SpaceMono-700';font-size:15px;color:var(--blue);background:var(--paper);padding:3px 6px 1px}
+.red{position:absolute;inset:0;mix-blend-mode:multiply;transform:translate(3px,-2px) rotate(-.15deg)}
+.big{position:absolute;left:30px;top:530px;font-family:'Fraunces-900';color:var(--red);font-size:270px;line-height:.78;letter-spacing:-.045em;transform:rotate(-6deg)}
+.disc{position:absolute;right:-90px;top:-110px;width:420px;height:420px;border-radius:50%;background:var(--red)}
+.h{position:absolute;left:52px;top:52px;font-family:'Fraunces-900';color:var(--blue);font-size:96px;line-height:.86;letter-spacing:-.04em;mix-blend-mode:multiply}
+.k{position:absolute;right:60px;top:84px;width:250px;text-align:right;font-family:'SpaceMono-700';font-size:20px;line-height:1.35;color:var(--paper);z-index:3}
+.ft{position:absolute;left:52px;right:52px;bottom:46px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Fraunces-900';color:var(--blue);mix-blend-mode:multiply}
+.ft .d{font-size:74px;line-height:.86;letter-spacing:-.03em}
+.ft .r{font-family:'SpaceMono-700';font-size:22px;line-height:1.45;text-align:right}
+.ft .r b{color:var(--red);font-weight:400}
+.seal{position:absolute;left:50%;bottom:40px;width:120px;translate:-50% 0;mix-blend-mode:multiply}
+.starve{position:absolute;inset:0;background:url(fx/riso_starve.png);opacity:.45}
+</style></head><body><div class="p">
+<div class="grid"><div class="cell"><img src="fx/faces/riso_donalds.png"><span>DONALDS · FL</span></div><div class="cell"><img src="fx/faces/riso_ramaswamy.png"><span>RAMASWAMY · OH</span></div><div class="cell"><img src="fx/faces/riso_blackburn.png"><span>BLACKBURN · TN</span></div><div class="cell"><img src="fx/faces/riso_abbott.png"><span>ABBOTT · TX</span></div><div class="cell"><img src="fx/faces/riso_tuberville.png"><span>TUBERVILLE · AL</span></div><div class="cell"><img src="fx/faces/riso_sanders.png"><span>SANDERS · AR</span></div><div class="cell"><img src="fx/faces/riso_collins.png"><span>COLLINS · ME</span></div><div class="cell"><img src="fx/faces/riso_paxton.png"><span>PAXTON · TX</span></div><div class="cell"><img src="fx/faces/riso_ayotte.png"><span>AYOTTE · NH</span></div><div class="cell"><img src="fx/faces/riso_whatley.png"><span>WHATLEY · NC</span></div><div class="cell"><img src="fx/faces/riso_hinson.png"><span>HINSON · IA</span></div><div class="cell"><img src="fx/faces/riso_barr.png"><span>BARR · KY</span></div></div>
+<div class="red"><div class="disc"></div><div class="big">Watch<br>Party!</div></div>
+<div class="h">Election<br>Night</div>
+<div class="k">17 races<br>13 states<br>1 room</div>
+<div class="ft"><div class="d">Tue 11.03<br>7:30 pm</div><div class="r">CB1 · ROOM 319<br><b>FREE FOOD</b><br>UCF GOP</div></div>
+<img class="seal" src="../../../brand/ucfgop/seal_w.png">
+<div class="starve"></div>
+</div></body></html>

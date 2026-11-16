@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+/* Homemade candidate flyer (Frank Sobotka, The Wire): white page, every line its own font,
+   centred, black only, Word clip-art + a low-res printed photo. */
+html,body{margin:0;background:#fff}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:#000;text-align:center}
+.ln{position:absolute;left:0;right:0;white-space:nowrap;line-height:1;display:flex;justify-content:center}
+.cl{font-family:'Superclarendon';font-weight:900}
+.cp{font-family:'Copperplate';font-weight:700}
+.cx{display:inline-block;transform:scaleX(.66);font-family:'Superclarendon';font-weight:900;letter-spacing:-1px}
+.photo{position:absolute;left:375px;top:286px;width:330px;height:374px;object-fit:cover;filter:saturate(.85)}
+.tack{position:absolute;left:526px;top:290px}
+.seal{position:absolute;left:60px;top:330px}
+.flag{position:absolute;left:745px;top:330px}
+</style></head><body><div class="page">
+
+<div class="ln cl" style="top:44px;font-size:104px">GET OUT AND</div>
+<div class="ln" style="top:150px;font-size:142px"><span class="cx">VOTE TODAY</span></div>
+
+<img class="photo" src="fx/tower_lofi.jpg">
+<svg class="tack" width="28" height="22" viewBox="0 0 28 22"><ellipse cx="14" cy="11" rx="12" ry="9" fill="#b9b2a4" stroke="#6d665c" stroke-width="2"/><ellipse cx="14" cy="10" rx="5" ry="3.5" fill="none" stroke="#6d665c" stroke-width="2"/></svg>
+
+<!-- clip-art seal: thin serif ring text, pale star, real shield faint in the middle -->
+<svg class="seal" width="280" height="280" viewBox="0 0 280 280">
+  <defs><path id="ring" d="M140,140 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
+  <circle cx="140" cy="140" r="96" fill="none" stroke="#000" stroke-width="2"/>
+  <polygon points="140,62 159,118 218,118 170,152 188,208 140,174 92,208 110,152 62,118 121,118" fill="#f6dfe6"/>
+  <image href="../../../brand/ufcr/shield.png" x="100" y="112" width="80" height="98" opacity=".55"/>
+  <text font-family="Times New Roman" font-weight="700" font-size="22" letter-spacing="1"><textPath href="#ring" startOffset="0">COLLEGE REPUBLICANS ★ GAINESVILLE FLORIDA ★</textPath></text>
+  
+</svg>
+
+<!-- clip-art flag with a big black check -->
+<svg class="flag" width="290" height="250" viewBox="0 0 290 250">
+  <g transform="translate(6,96)">
+    <path d="M0,0 C40,-10 80,10 120,0 C160,-10 200,10 230,0 L230,140 C200,150 160,130 120,140 C80,150 40,130 0,140 Z" fill="#fff" stroke="#999" stroke-width="1.5"/>
+    <clipPath id="fl"><path d="M0,0 C40,-10 80,10 120,0 C160,-10 200,10 230,0 L230,140 C200,150 160,130 120,140 C80,150 40,130 0,140 Z"/></clipPath>
+    <g clip-path="url(#fl)" fill="#e8202a">
+      <rect y="-10" width="230" height="20"/><rect y="30" width="230" height="11"/><rect y="52" width="230" height="11"/><rect y="74" width="230" height="11"/><rect y="96" width="230" height="11"/><rect y="118" width="230" height="11"/><rect y="140" width="230" height="11"/>
+      <rect x="0" y="-10" width="100" height="85" fill="#2b3a9c"/>
+      <g fill="#fff">
+        <circle cx="12" cy="8" r="2.4"/><circle cx="32" cy="8" r="2.4"/><circle cx="52" cy="8" r="2.4"/><circle cx="72" cy="8" r="2.4"/><circle cx="90" cy="8" r="2.4"/>
+        <circle cx="22" cy="22" r="2.4"/><circle cx="42" cy="22" r="2.4"/><circle cx="62" cy="22" r="2.4"/><circle cx="82" cy="22" r="2.4"/>
+        <circle cx="12" cy="36" r="2.4"/><circle cx="32" cy="36" r="2.4"/><circle cx="52" cy="36" r="2.4"/><circle cx="72" cy="36" r="2.4"/><circle cx="90" cy="36" r="2.4"/>
+        <circle cx="22" cy="50" r="2.4"/><circle cx="42" cy="50" r="2.4"/><circle cx="62" cy="50" r="2.4"/><circle cx="82" cy="50" r="2.4"/>
+        <circle cx="12" cy="64" r="2.4"/><circle cx="32" cy="64" r="2.4"/><circle cx="52" cy="64" r="2.4"/><circle cx="72" cy="64" r="2.4"/><circle cx="90" cy="64" r="2.4"/>
+      </g>
+    </g>
+  </g>
+  <path d="M70,150 L104,132 L132,190 C170,110 220,40 282,6 C238,60 180,140 140,236 L118,236 Z" fill="#000" stroke="#fff" stroke-width="5" paint-order="stroke"/>
+</svg>
+
+<div class="ln cp" style="top:690px;font-size:76px">POLLS OPEN</div>
+<div class="ln" style="top:768px;font-size:138px"><span class="cx">7 AM &ndash; 7 PM</span></div>
+<div class="ln" style="top:916px;font-size:80px"><span class="cx" style="transform:scaleX(.6)">COLLEGE STUDENTS CAN CHANGE</span></div>
+<div class="ln" style="top:1004px;font-size:80px"><span class="cx" style="transform:scaleX(.6)">THEIR ADDRESS AT THE POLLS</span></div>
+<div class="ln cp" style="top:1106px;font-size:50px">FIND YOUR PRECINCT AT</div>
+<div class="ln" style="top:1160px;font-size:92px"><span class="cx">VOTEALACHUA.GOV</span></div>
+<div class="ln cp" style="top:1268px;font-size:52px">UF COLLEGE REPUBLICANS</div>
+
+</div></body></html>

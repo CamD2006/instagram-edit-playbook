@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--blue:#0a2a8f;--ink:#0b0b0b;--paper:#fff;--orange:#FA4616}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;background:var(--blue);overflow:hidden}
+.dots{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.42) 4px,transparent 4.6px) 0 0/22px 22px;
+ -webkit-mask:linear-gradient(200deg,transparent 30%,rgba(0,0,0,.7) 70%,#000 100%)}
+.h{position:absolute;left:64px;font-family:Anton;text-transform:uppercase;line-height:.82;letter-spacing:-.02em;color:#fff;
+ text-shadow:10px 10px 0 var(--ink)}
+.hd{position:absolute;left:64px;top:60px;display:flex;flex-direction:column;gap:18px}
+.hd .h{position:static}
+.guy{position:absolute;right:-20px;top:300px;width:620px;transform:rotate(2deg)}
+.tag{position:absolute;left:70px;top:610px;width:420px;background:var(--paper);transform:rotate(-9deg);
+ padding:30px 34px 30px 34px;box-shadow:12px 12px 0 var(--ink);border-radius:6px 26px 26px 6px}
+.tag:before{content:'';position:absolute;left:18px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:var(--blue);box-shadow:inset 2px 2px 0 rgba(0,0,0,.4)}
+.tag .k{font-family:'SpaceMono-700';font-size:22px;letter-spacing:.16em;color:#555;padding-left:30px}
+.tag .pr{font-family:Anton;font-size:168px;line-height:.9;color:var(--ink);padding-left:26px;margin:6px 0 4px;letter-spacing:-.02em}
+.tag .s{font-family:'SpaceMono-700';font-size:24px;letter-spacing:.06em;color:var(--ink);padding-left:30px;line-height:1.35}
+.string{position:absolute;left:300px;top:540px;width:290px;height:3px;background:#fff;transform-origin:0 50%;transform:rotate(-37deg);box-shadow:2px 2px 0 rgba(0,0,0,.5)}
+.chip{position:absolute;left:520px;top:520px;background:var(--orange);color:#fff;font-family:Anton;font-size:56px;line-height:.9;padding:14px 22px 8px;
+ transform:rotate(6deg);box-shadow:8px 8px 0 var(--ink);text-transform:uppercase;display:none}
+.bar{position:absolute;left:-40px;top:1200px;width:1200px;height:112px;background:var(--ink);transform:rotate(-2deg);
+ display:flex;align-items:center;padding-left:96px}
+.bar span{font-family:Anton;font-size:84px;color:#fff;letter-spacing:.01em;text-transform:uppercase;transform:translateY(3px)}
+.bar b{color:var(--orange);font-weight:400}
+.info{position:absolute;left:66px;top:470px;background:var(--orange);color:#fff;font-family:'BarlowCondensed-800';font-size:33px;letter-spacing:.09em;
+ padding:12px 20px 8px;transform:rotate(-2deg);text-transform:uppercase;box-shadow:7px 7px 0 var(--ink)}
+.shield{position:absolute;right:60px;top:70px;width:150px;filter:drop-shadow(6px 6px 0 rgba(0,0,0,.9))}
+</style></head><body><div class="p">
+<div class="dots"></div>
+<div class="hd"><div class="h" data-fit="560" style="font-size:240px">OWN THE</div><div class="h" data-fit="560" style="font-size:240px">SIGN.</div></div>
+<img class="guy" src="fx2/st_19.png">
+<div class="info">8 pieces · one of each</div>
+<div class="bar"><span>UFCR.ONLINE<b>/</b>SNEAKO</span></div>
+<img class="shield" src="../../../brand/ufcr/shield.png">
+</div><script src="../../../engine/poster.js"></script></body></html>

@@ -1,6 +1,8 @@
-# UFCR edit playbook
+# UFCR video and photo playbook
 
-How UF College Republicans' "remake this TikTok" edits are made, written so another person or another Claude
+How UF College Republicans' videos and graphics are made. **Video:** the "remake this TikTok" edits (everything below). **Photo:** posters, carousels and letterhead, in [`posters/`](posters/README.md).
+
+It is written so another person or another Claude
 session can run the whole thing without the original conversation.
 
 The owner (a UFCR officer) sends a link to a short reference edit. We rebuild it shot for shot, keeping its cuts,
@@ -21,6 +23,7 @@ reviews every frame and delivers.
 | `tools/` | Configurable scripts: contact sheets and cuts, beat onsets, the render engine, face ID, clean runs, the social library crawler and indexer, queue and delivery helpers. See `tools/README.md`. |
 | `examples/` | Four scrubbed build.py files from delivered edits (21A collage, 36A reptile macro, 40A sticker pop, 41A kinetic type), each with a header saying what it was. |
 | `templates/` | `edit_brief.md` (the shared builder brief, generic) and `queue.md`. |
+| `posters/` | **Photo playbook.** Poster/carousel/letterhead engine (HTML -> Chrome -> print fx), house-style playbook, reference notes, and the build scripts of every delivered poster job. See `posters/README.md`. |
 
 No footage, audio, images, face prints, face crops, credentials or rclone config are in this repo, and none may be
 added (`.gitignore` blocks the media types; run `tools/publish_check.sh .` before every push).

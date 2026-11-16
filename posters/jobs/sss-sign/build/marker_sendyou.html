@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+body{margin:0;width:1800px;height:1440px;background:#fff;position:relative;overflow:hidden;font-family:'Inter-800'}
+.sheet{position:absolute;left:150px;top:110px;width:1500px;height:1000px;background:#fff;outline:4px solid #111}
+.box{position:absolute;border:2px dashed rgba(0,0,0,.3);box-sizing:border-box}
+.L{position:absolute;display:flex;align-items:center;justify-content:center}
+.L span{color:#111;line-height:1;display:inline-block;transform-origin:center}
+.g{position:absolute;left:0;width:1500px;height:2px;background:rgba(0,0,0,.25)}
+.lab{position:absolute;font-size:24px;color:#222;white-space:nowrap}
+.n{position:absolute;font-size:17px;color:#444;text-align:center}
+h1{position:absolute;left:150px;top:28px;margin:0;font-size:40px}
+.note{position:absolute;left:150px;top:1185px;font-size:27px;line-height:1.55;width:1500px}
+body.clean .box,body.clean .g,body.clean .lab,body.clean .n,body.clean h1,body.clean .note,body.clean .guide{display:none}
+body.clean{width:1500px;height:1000px} body.clean .sheet{left:0;top:0;outline:none}
+</style></head><body>
+<h1>30 × 20 HOME IS WHERE WE SEND YOU — marker + yellow face</h1>
+<div class="sheet" id="c"></div>
+<div class="note"><b>Letters:</b> 4" tall × 2" wide (I = ¾") · ½" between letters · 1¼" between words · ¾" strokes · lines start 11¼" from left<br><b>Pencil lines</b> 2½", 6½", 8", 12", 13½", 17½" down from top<br><b>Face:</b> 8½" circle centered 5½" across, 10" down (string compass: 4¼") · fill yellow, ½" black outline · eyes ¾"×1¼" ovals at 4" and 7" across, 8¾" down · smile 3" → 8" across at 11" down, dipping to 12½"</div>
+<script>
+if(location.search.includes('clean'))document.body.classList.add('clean');
+document.fonts.ready.then(()=>{
+const c=document.getElementById('c'),S=50;
+[2.5,6.5,8,12,13.5,17.5].forEach(y=>{const d=document.createElement('div');d.className='g';d.style.top=y*S+'px';c.appendChild(d)});
+const fr=v=>{const w=Math.floor(v),f=v-w;return (w?w:'')+(f==.25?'¼':f==.5?'½':f==.75?'¾':'')};
+function line(txt,top,starts,W,h){[...txt].forEach((ch,i)=>{const x=starts[i];const w=ch=='I'?0.75:W;
+ const P={left:x*S+'px',top:top*S+'px',width:w*S+'px',height:h*S+'px'};
+ const b=document.createElement('div');b.className='box';Object.assign(b.style,P);c.appendChild(b);
+ const L=document.createElement('div');L.className='L';Object.assign(L.style,P);
+ const s=document.createElement('span');s.textContent=ch;s.style.fontSize=(h*S*1.37)+'px';L.appendChild(s);c.appendChild(L);
+ const r=s.getBoundingClientRect();s.style.transform=`scale(${w*S/r.width*0.97},1)`;
+ const n=document.createElement('div');n.className='n';n.textContent=fr(x)+'–'+fr(x+w);
+ Object.assign(n.style,{left:(x*S-20)+'px',width:(w*S+40)+'px',top:((top+h)*S+4)+'px'});c.appendChild(n);});}
+line('HOMEIS',2.5,[11.25,13.75,16.25,18.75,22,23.25],2,4);
+line('WHEREWE',8,[11.25,13.75,16.25,18.75,21.25,24.5,27],2,4);
+line('SENDYOU',13.5,[11.25,13.75,16.25,18.75,22,24.5,27],2,4);
+c.insertAdjacentHTML('beforeend',`<svg style="position:absolute;left:0;top:0" width="1500" height="1000" viewBox="0 0 30 20">
+<circle cx="5.5" cy="10" r="4" fill="#FFD21F" stroke="#111" stroke-width=".5"/>
+<g class="guide"><line x1="5.5" y1="5.4" x2="5.5" y2="14.6" stroke="#c33" stroke-width=".04" stroke-dasharray=".2 .15"/><line x1=".9" y1="10" x2="10.1" y2="10" stroke="#c33" stroke-width=".04" stroke-dasharray=".2 .15"/></g>
+<ellipse cx="4" cy="8.75" rx=".38" ry=".62" fill="#111"/><ellipse cx="7" cy="8.75" rx=".38" ry=".62" fill="#111"/>
+<path d="M3 11 Q5.5 14 8 11" fill="none" stroke="#111" stroke-width=".55" stroke-linecap="round"/></svg>`);
+const lab=(t,x,y)=>{const d=document.createElement('div');d.className='lab';d.textContent=t;d.style.left=x+'px';d.style.top=y+'px';document.body.appendChild(d)};
+lab('2½"',92,110+50);lab('4"',105,110+210);lab('1½"',92,110+345);lab('4"',105,110+485);lab('1½"',92,110+620);lab('4"',105,110+760);lab('2½"',92,110+910);
+lab('← 30" →',860,1125);lab('20"',1665,590);
+});
+</script></body></html>

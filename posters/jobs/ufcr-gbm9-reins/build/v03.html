@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#060705}
+.p{position:relative;width:1080px;height:1350px;background:radial-gradient(ellipse 70% 55% at 50% 42%,#0f160d,#050605 75%);overflow:hidden}
+.moss{position:absolute;left:0;top:-30px;width:1080px;height:760px;object-fit:cover;opacity:.55;mix-blend-mode:screen;
+ -webkit-mask:linear-gradient(#000 0%,rgba(0,0,0,.55) 50%,transparent 100%)}
+.rings{position:absolute;left:0;top:0}
+.arch{position:absolute;left:70px;top:56px;width:940px;height:1090px;border:2px solid rgba(157,179,106,.75);border-radius:470px 470px 0 0;
+ box-shadow:inset 0 0 0 10px rgba(6,7,5,.0), 0 0 0 10px rgba(6,7,5,1), 0 0 0 11px rgba(157,179,106,.35)}
+.glow{position:absolute;left:-95px;top:70px;width:1320px;opacity:.75;mix-blend-mode:screen}
+.st{position:absolute;left:-60px;top:100px;width:1230px;filter:drop-shadow(0 0 18px rgba(157,179,106,.55));
+ -webkit-mask:linear-gradient(#000 78%,transparent 99%)}
+.num{position:absolute;left:0;right:0;top:12px;text-align:center;font-family:'CormorantGaramond-600';font-size:44px;letter-spacing:.5em;padding-left:.5em;color:#d9e2c4;z-index:4}
+.coord{position:absolute;font-family:Michroma;font-size:13px;letter-spacing:.2em;color:#9db36a;z-index:4;line-height:1.7}
+.rw{position:absolute;left:160px;top:892px;z-index:5;font-family:Anton;text-transform:uppercase;line-height:.9;color:#eef0e4}
+.rw span{display:block}
+.rw .e{position:absolute;left:0;top:0;color:transparent;-webkit-text-stroke:2px #b7cf7c}
+.rw .e1{transform:translateY(.1em);opacity:.9}.rw .e2{transform:translateY(.2em);opacity:.6}.rw .e3{transform:translateY(.3em);opacity:.32}
+.rw .cr{position:absolute;left:0;top:0;color:#ff2a3c;mix-blend-mode:screen;transform:translateX(.011em)}
+.rw .cg{position:absolute;left:0;top:0;color:#45ff8a;mix-blend-mode:screen;transform:translateX(-.011em);opacity:.85}
+.rw .m{position:relative;text-shadow:0 0 .06em rgba(255,255,255,.5),0 0 .25em rgba(190,255,150,.25)}
+.rw .sl{position:absolute;left:0;top:0;color:#eef0e4;clip-path:inset(36% 0 54% 0);transform:translateX(.03em)}
+.rw .sl2{position:absolute;left:0;top:0;color:#eef0e4;clip-path:inset(76% 0 17% 0);transform:translateX(-.035em)}
+.pre{position:absolute;left:0;right:0;top:836px;text-align:center;font-family:'Syncopate-700';font-size:30px;letter-spacing:.9em;padding-left:.9em;color:#d9e2c4;z-index:5;
+ text-shadow:0 0 14px rgba(190,255,150,.45)}
+.pre i{font-style:normal;color:#b01524}
+.i{position:absolute;left:0;right:0;top:1290px;text-align:center;font-family:Michroma;font-size:18px;letter-spacing:.22em;padding-left:.22em;color:#cdd5bb;z-index:5}
+.i b{color:#b01524;font-weight:400;padding:0 .4em}
+.fade{position:absolute;left:0;right:0;top:760px;height:590px;background:linear-gradient(transparent,rgba(5,6,5,.92) 38%,#050605 100%);z-index:3}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 4px);z-index:6;pointer-events:none}
+.grit{position:absolute;inset:0;mix-blend-mode:screen;opacity:.33;z-index:7;pointer-events:none}
+.sh{position:absolute;right:44px;bottom:30px;width:62px;z-index:8;filter:drop-shadow(4px 4px 0 rgba(0,0,0,.9))}
+</style></head><body><div class="p">
+<img class="moss" src="fx/moss_green.jpg">
+<img class="rings" src="fx/rings.svg" style="width:1080px;height:1350px">
+<div class="arch"></div>
+<img class="glow" src="fx/xray_glow.png">
+<img class="st" src="fx/xray.png">
+<div class="num">VII</div>
+<div class="coord" style="left:40px;top:70px">28.57° N<br>80.65° W</div>
+<div class="coord" style="right:40px;top:70px;text-align:right">FLA.<br>MDCCCXLV</div>
+<div class="pre">TAKE<i> ✦ </i>THE</div>
+<div class="rw" data-fit="760" style="font-size:300px">
+ <span class="e e3">REINS</span><span class="e e2">REINS</span><span class="e e1">REINS</span>
+ <span class="cr">REINS</span><span class="cg">REINS</span>
+ <span class="m">REINS</span><span class="sl">REINS</span><span class="sl2">REINS</span></div>
+<div class="i">GBM 9<b>✦</b>TUE 11.10<b>✦</b>6:30 PM<b>✦</b>ANDERSON 0021</div>
+<div class="fade"></div>
+<div class="scan"></div><img class="grit" src="fx/grit.png">
+<img class="sh" src="../../../brand/ufcr/shield.png">
+</div><script src="../../../engine/poster.js"></script>
+</body></html>

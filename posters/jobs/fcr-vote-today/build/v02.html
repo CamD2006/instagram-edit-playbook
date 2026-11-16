@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--navy:#13235B;--red:#C8202F;--or:#FA4616;--cream:#F4EAD3;--blue:#0021A5}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;background:var(--cream);overflow:hidden}
+.p:before{content:"";position:absolute;inset:0;z-index:0;background:
+ radial-gradient(ellipse at 50% 38%,transparent 50%,rgba(120,80,30,.2) 100%),
+ repeating-linear-gradient(0deg,rgba(120,90,40,.03) 0 2px,transparent 2px 5px)}
+.sun{position:absolute;left:540px;top:520px;width:2000px;height:2000px;margin:-1000px;border-radius:50%;
+ background:repeating-conic-gradient(rgba(200,32,47,.055) 0 5deg,transparent 5deg 10deg);
+ -webkit-mask:radial-gradient(circle,#000 20%,transparent 46%)}
+.frame{position:absolute;inset:26px;border:3px solid var(--navy);outline:1.5px solid var(--navy);outline-offset:-10px}
+.kick{position:absolute;left:0;right:0;top:66px;text-align:center;font-family:'Oswald-700';font-size:28px;letter-spacing:.42em;color:var(--navy)}
+.kick:before,.kick:after{content:"★";color:var(--red);margin:0 16px;letter-spacing:0}
+.h{position:absolute;left:0;right:0;text-align:center;font-family:Shrikhand;line-height:1}
+.h1{top:104px;font-size:250px;color:var(--red);text-shadow:4px 4px 0 var(--cream),8px 8px 0 var(--navy)}
+.h2{top:330px;font-size:132px;color:var(--navy);text-shadow:3px 3px 0 var(--cream),6px 6px 0 var(--red)}
+.pin{position:absolute;filter:drop-shadow(2px 4px 2px rgba(0,0,0,.3)) drop-shadow(8px 14px 12px rgba(60,30,0,.25))}
+.stk{position:absolute;filter:drop-shadow(1px 2px 1px rgba(0,0,0,.22)) drop-shadow(5px 9px 9px rgba(60,30,0,.2))}
+.pin svg,.stk svg{display:block;width:100%;height:auto}
+.note{position:absolute;left:70px;right:70px;top:806px;background:var(--navy);padding:34px 40px 30px;text-align:center;
+ box-shadow:10px 10px 0 var(--red)}
+.note:before{content:"";position:absolute;inset:10px;border:2px solid rgba(244,234,211,.55)}
+.note .t{font-family:Ultra;font-size:47px;line-height:1.14;text-transform:uppercase;color:var(--cream);letter-spacing:.01em}
+.note .t em{font-style:normal;color:var(--or)}
+.note .f{margin-top:16px;font-family:'Inter-600';font-size:21px;line-height:1.35;color:rgba(244,234,211,.85)}
+.url{position:absolute;left:0;right:0;top:1166px;text-align:center}
+.url i{display:block;font-style:normal;font-family:'Oswald-700';font-size:26px;letter-spacing:.42em;color:var(--navy)}
+.url span{display:block;margin-top:6px;font-family:AlfaSlabOne;font-size:64px;line-height:1;color:var(--red);text-shadow:4px 4px 0 var(--navy)}
+</style></head><body><div class="p">
+<div class="sun"></div>
+<div class="frame"></div>
+<div class="kick">TUESDAY · NOV 3</div>
+<div class="h h1">Vote</div>
+<div class="h h2">Today!</div>
+<div class="pin" data-pin="polls"  style="left:96px;top:560px;width:200px;transform:rotate(-10deg)"></div>
+<div class="pin" data-pin="vote"   style="left:282px;top:510px;width:270px;transform:rotate(-4deg)"></div>
+<div class="stk" data-stk="ivoted" style="left:566px;top:566px;width:236px;transform:rotate(8deg)"></div>
+<div class="pin" data-pin="ufcr"   style="left:806px;top:548px;width:184px;transform:rotate(9deg)"></div>
+<div class="note"><div class="t">College students can <em>change their voting address</em> at the polls</div>
+<div class="f">Registered in Florida? Update it at the precinct where you live now and vote there. Bring photo &amp; signature ID.</div></div>
+<div class="url"><i>FIND YOUR POLLING PLACE</i><span>DOS.FL.GOV/ELECTIONS</span></div>
+</div><script src="pins.js"></script><script src="../../../engine/poster.js"></script>
+</body></html>

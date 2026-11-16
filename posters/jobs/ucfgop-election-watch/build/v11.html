@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--navy:#0f2a44;--red:#c8242c;--blue:#78a3b3;--cream:#f5e1a4}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--cream)}
+.bgL{position:absolute;left:0;top:0;width:540px;height:1060px;background:var(--blue)}
+.bgR{position:absolute;right:0;top:0;width:540px;height:1060px;background:var(--red)}
+.stripes{position:absolute;right:0;top:0;width:540px;height:1060px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.0) 0 26px,rgba(245,225,164,.16) 26px 52px)}
+.byron{position:absolute;left:-10px;top:120px;width:1130px}
+.band{position:absolute;left:0;right:0;top:1040px;height:310px;background:var(--navy)}
+.name{position:absolute;left:90px;top:1056px;font-family:'Montserrat-900';color:var(--cream);line-height:1;letter-spacing:.02em}
+.sub{position:absolute;left:0;right:0;top:1228px;text-align:center;font-family:'Montserrat-900';font-size:27px;letter-spacing:.16em;color:var(--blue);text-transform:uppercase}
+.sub2{position:absolute;left:0;right:0;top:1272px;text-align:center;font-family:'Montserrat-900';font-size:27px;letter-spacing:.16em;color:var(--cream);text-transform:uppercase}
+.sub2 b{color:var(--red);font-weight:400}
+.kick{position:absolute;left:58px;top:52px;font-family:'Montserrat-900';font-size:22px;letter-spacing:.2em;color:var(--navy);text-transform:uppercase;line-height:1.35}
+.seal{position:absolute;right:52px;top:40px;width:120px}
+.tex{position:absolute;inset:0;background:url(fx/grunge_dark.png);mix-blend-mode:screen;opacity:.14}
+</style></head><body><div class="p">
+<div class="bgL"></div><div class="bgR"></div><div class="stripes"></div>
+<img class="byron" src="fx/byron_hope.png">
+<div class="band"></div>
+<div class="name" data-fit="900" style="font-size:150px">DONALDS</div>
+<div class="sub">For Governor · Watch the results with UCF GOP</div>
+<div class="sub2">Tue 11.03 <b>/</b> 7:30 PM <b>/</b> CB1 Rm 319 <b>/</b> Free food</div>
+<div class="kick">Election Night<br>Watch Party</div>
+<img class="seal" src="../../../brand/ucfgop/seal_w.png">
+<div class="tex"></div>
+</div><script src="../../../engine/poster.js"></script>
+<script>document.fonts.ready.then(()=>{const e=document.querySelector('.name');e.style.left=(540-e.getBoundingClientRect().width/2)+'px';})</script>
+</body></html>

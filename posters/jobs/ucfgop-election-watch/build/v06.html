@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--ink:#1b1a17;--red:#b3202a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:url(fx/newsprint.png);color:var(--ink)}
+.wrap{position:absolute;left:56px;right:56px;top:44px}
+.mast{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:10px}
+.ear{width:150px;font-family:'Newsreader-600';font-size:15px;line-height:1.25;text-transform:uppercase;letter-spacing:.04em}
+.ear img{width:118px;display:block}
+.ear.r{text-align:right;border:1.5px solid var(--ink);padding:10px 12px}
+.ear.r b{display:block;font-family:'Anton';font-weight:400;font-size:40px;letter-spacing:0;line-height:.95;color:var(--red)}
+.name{font-family:UnifrakturMaguntia;font-size:63px;white-space:nowrap;line-height:1;letter-spacing:-.01em;text-align:center}
+.dl{display:flex;justify-content:space-between;border-bottom:3px double var(--ink);padding:9px 2px 8px;font-family:'Newsreader-600';font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+.hl{font-family:'BodoniModa-800';font-size:170px;line-height:.88;letter-spacing:-.035em;text-align:center;margin-top:20px}
+.deck{font-family:'Newsreader-600';font-style:italic;font-size:31px;line-height:1.2;text-align:center;margin:16px 40px 18px}
+.row{display:grid;grid-template-columns:560px 1fr;gap:26px;border-top:1px solid var(--ink);padding-top:16px}
+.photo img{width:560px;height:410px;object-fit:cover;display:block;border:1px solid var(--ink)}
+.cap{font-family:'Newsreader-600';font-size:14.5px;line-height:1.3;margin-top:6px;letter-spacing:.01em}
+.col{font-family:'Newsreader-600';font-weight:400;font-size:19px;line-height:1.36;text-align:left}
+.col h3{font-family:'BodoniModa-800';font-size:34px;line-height:1;text-align:left;margin-bottom:10px;letter-spacing:-.02em}
+.col p{margin-bottom:9px;text-indent:1.2em}.col p:first-of-type{text-indent:0}
+.col .drop::first-letter{float:left;font-family:'BodoniModa-800';font-size:66px;line-height:.8;padding:4px 6px 0 0}
+.box{border:2px solid var(--ink);padding:12px 14px;margin-top:10px;font-family:'Anton';font-size:30px;line-height:1.08;text-transform:uppercase}
+.box span{color:var(--red)}
+.res{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px double var(--ink);margin-top:20px;padding-top:12px}.res div{border-right:1px solid var(--ink);padding:0 14px;text-align:center}.res div.last{border:0}.res i{display:block;font-family:'Newsreader-600';font-size:16px;letter-spacing:.12em;text-transform:uppercase;font-style:normal}.res b{display:block;font-family:'BodoniModa-800';font-weight:400;font-size:62px;line-height:1;letter-spacing:-.02em}.res span{font-family:'Newsreader-600';font-style:italic;font-size:15px}
+.crease{position:absolute;left:0;right:0;top:676px;height:3px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(0,0,0,.12));mix-blend-mode:normal}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 60%,rgba(80,60,30,.18) 100%)}
+</style></head><body><div class="p"><div class="wrap">
+<div class="mast">
+ <div class="ear"><img src="../../../brand/ucfgop/seal_w.png"></div>
+ <div class="name">The Knightly Republican</div>
+ <div class="ear r">Admission<b>FREE<br>FOOD</b>All Night</div>
+</div>
+<div class="dl"><span>Tuesday, November 3, 2026</span><span>Orlando, Fla. · Election Night Edition</span><span>UCF GOP</span></div>
+<div class="hl">AMERICA DECIDES</div>
+<div class="deck">UCF College Republicans host an Election Night Watch Party — results live on the big screen from 7:30 p.m.</div>
+<div class="row">
+ <div class="photo"><img src="fx/capitol_news.png"><div class="cap">The House, the Senate and the governor's mansion are on the ballot. Watch every call with us, live. — <i>UCF GOP</i></div></div>
+ <div class="col">
+  <h3>Watch Party Set for CB1, Room 319</h3>
+  <p class="drop">Polls close, the map fills in, and the UCF College Republicans will be watching every race together on Election Night.</p>
+  <p>Doors open at 7:30 p.m. in Classroom Building 1, Room 319. Food is free and the results run all night.</p>
+  <p>All students are welcome. Bring a friend.</p>
+  <div class="box">Tue. Nov. 3 · <span>7:30 PM</span><br>CB1 · Room 319</div>
+ </div>
+</div>
+<div class="res"><div><i>House</i><b>218</b><span>seats to win</span></div><div><i>Senate</i><b>51</b><span>seats to win</span></div><div><i>Florida</i><b>GOV</b><span>&amp; every race down-ballot</span></div><div class="last"><i>Results</i><b>LIVE</b><span>on the big screen</span></div></div>
+</div><div class="crease"></div><div class="shade"></div></div></body></html>

@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+body{margin:0;width:1600px;height:830px;background:#fff;font-family:'Inter-800';position:relative;overflow:hidden}
+.cloth{position:absolute;left:80px;top:90px;width:1440px;height:480px;background:#efe6d2;outline:3px solid #222}
+.box{position:absolute;border:2px dashed rgba(0,0,0,.35);box-sizing:border-box}
+.L{position:absolute;display:flex;align-items:center;justify-content:center;overflow:visible}
+.L span{font-family:'Inter-800';color:#111;line-height:1;display:inline-block;transform-origin:center}
+.c{position:absolute;left:720px;top:0;height:480px;border-left:2px dashed #c33}
+.lab{position:absolute;font:600 22px 'Inter-800';color:#333;white-space:nowrap}
+.dim{position:absolute;background:#333}
+.g{position:absolute;height:2px;background:rgba(200,50,50,.6);left:0;width:1440px}
+h1{position:absolute;left:80px;top:18px;margin:0;font:34px 'Inter-800';color:#111}
+.note{position:absolute;left:80px;top:690px;font:24px/1.55 'Inter-800';color:#222;width:1440px}
+</style></head><body>
+<h1>4 × 12 ft banner — 1 square = 1 letter box (scale: 10 px = 1 in)</h1>
+<div class="cloth" id="c"><div class="c"></div></div>
+<div class="note" id="n"></div>
+<script>
+document.fonts.ready.then(()=>{
+const c=document.getElementById('c'),S=10;
+const g=y=>{const d=document.createElement('div');d.className='g';d.style.top=y*S+'px';c.appendChild(d)};
+[4,19,23,43].forEach(g);
+function line(txt,top,h,w,starts){[...txt.replace(' ','')].forEach((ch,i)=>{
+ const b=document.createElement('div');b.className='box';Object.assign(b.style,{left:starts[i]*S+'px',top:top*S+'px',width:w*S+'px',height:h*S+'px'});c.appendChild(b);
+ const L=document.createElement('div');L.className='L';Object.assign(L.style,{left:starts[i]*S+'px',top:top*S+'px',width:w*S+'px',height:h*S+'px'});
+ const s=document.createElement('span');s.textContent=ch;s.style.fontSize=(h*S*1.37)+'px';L.appendChild(s);c.appendChild(L);
+ const r=s.getBoundingClientRect();s.style.transform=`scale(${(w*S)/r.width*0.98},1)`;
+ const t=document.createElement('div');t.className='lab';t.style.fontSize='15px';t.textContent=starts[i]+'–'+(starts[i]+w);
+ Object.assign(t.style,{left:(starts[i]*S)+'px',top:((top+h)*S+3)+'px',width:w*S+'px',textAlign:'center'});c.appendChild(t);
+});}
+line('ARREST THE',4,15,10,[16,28,40,52,64,76,94,106,118]);
+line('HOMELESS',23,20,13,[13,28,43,58,73,88,103,118]);
+const lab=(t,x,y,a)=>{const d=document.createElement('div');d.className='lab';d.textContent=t;d.style.left=x+'px';d.style.top=y+'px';if(a)d.style.transform='translateX(-50%)';document.body.appendChild(d)};
+lab('16"',80+80,90+105,1);lab('16"',80+1360,90+105,1);lab('13"',80+65,90+320,1);lab('13"',80+1375,90+320,1);
+lab('← 144" (12 ft) →',800,590,1);lab('center 72"',800,62,1);
+lab('4"',20,90+12);lab('15"',14,90+105);lab('4"',20,90+200);lab('20"',14,90+320);lab('5"',20,90+445);
+document.getElementById('n').innerHTML='<b>Top line:</b> letters 15" tall × 10" wide, 2" gaps, 8" word space · stroke 2.5"<br><b>Bottom line:</b> letters 20" tall × 13" wide, 2" gaps · stroke 3.5"<br>Small numbers under each box = inches from the LEFT edge. Red lines = chalk lines at 4", 19", 23", 43" down from top.';
+});
+</script></body></html>

@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><title>D2 Capitol</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Archivo:wdth,wght@62..125,100..900&display=block" rel="stylesheet"><link rel="stylesheet" href="study.css">
+<style>
+.p { background: var(--deep); color: var(--cream); }
+.sky { left: 0; top: 0; width: 1350px; height: 1060px; background: linear-gradient(180deg, #0b1433 0%, #16255a 30%, #3b2f62 52%, #b8483a 74%, #f0703a 86%, #f6a05a 100%); }
+.cap { left: -25px; top: 222px; width: 1400px; }
+.fade { left: 0; top: 900px; width: 1350px; height: 150px; background: linear-gradient(180deg, rgba(11,20,51,0), var(--deep)); }
+.h { left: 82px; top: 74px; font-weight: 500; font-size: 64px; line-height: 1.0; letter-spacing: -.02em; }
+.sub { left: 84px; top: 222px; color: var(--cream); opacity: .8; }
+.crest { right: 84px; top: 84px; width: 118px; }
+.big { left: 78px; top: 1088px; color: var(--cream); }
+.big div + div { margin-top: 6px; }
+.bot { left: 84px; right: 84px; bottom: 76px; display: flex; justify-content: space-between; }
+.bot .o { color: var(--orange); }
+.grain { mix-blend-mode: overlay; opacity: .35; }
+</style></head><body><div class="p">
+<div class="a sky"></div>
+<img class="a cap" src="art/capitol_mono.png">
+<div class="a fade"></div>
+<div class="a h serif">Florida College Republicans<br>launches a</div>
+<div class="a sub label">Chartered by the Republican Party of Florida</div>
+<img class="a crest" src="art/crest.png">
+<div class="a big cond"><div><span class="same">State</span></div><div><span id="fitline" data-fit="1192">Federation</span></div></div>
+<div class="a bot label"><span>Press Release &nbsp;|&nbsp; October 4, 2026</span><span class="o">flcollegegop.com</span></div>
+<div class="grain"></div><div class="gridov"></div>
+</div><script src="fit.js"></script><script>if(location.hash=="#grid")document.body.classList.add("g")</script>
+<script>document.fonts.ready.then(function(){setTimeout(function(){var f=document.getElementById('fitline').style.fontSize;document.querySelectorAll('.same').forEach(function(e){e.style.fontSize=f})},60)});</script>
+</body></html>

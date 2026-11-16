@@ -1,0 +1,9 @@
+Poster study, 2026-10-04. What changed versus the earlier sets:
+- one hero image per piece, cropped with intent; no stacks of effects
+- palette: navy #13204a / #0f1a40, orange #f0562a, cream #efe8da, ink #121212
+- two families: Fraunces (serif, display + body) and Archivo (headline caps, condensed, labels)
+- fixed margins (84px study, CRA positions for the press releases), three-level hierarchy
+- real screens: clean round-dot halftone and gradient-map duotones (prep.py), one shared paper grain
+- CRA format kept for releases: date line, centred caps headline, brush underline (Envato Line Brush 110,
+  flat orange with shadow), serif body, crest lockup left, contact right, CRA band geometry in flat colour
+Sources: Alexander (Musei Capitolini, PD), Antinous (PD), David replica (CC0), Old Capitol (CC0), all via Wikimedia Commons.

@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+body{margin:0;width:1800px;height:1440px;background:#fff;position:relative;overflow:hidden;font-family:'Inter-800'}
+.sheet{position:absolute;left:150px;top:110px;width:1500px;height:1000px;background:#fff;outline:4px solid #111}
+.box{position:absolute;border:2px dashed rgba(0,0,0,.3);box-sizing:border-box}
+.L{position:absolute;display:flex;align-items:center;justify-content:center}
+.L span{color:#111;line-height:1;display:inline-block;transform-origin:center}
+.g{position:absolute;left:0;width:1500px;height:2px;background:rgba(0,0,0,.25)}
+.lab{position:absolute;font-size:24px;color:#222;white-space:nowrap}
+.n{position:absolute;font-size:17px;color:#444;text-align:center}
+h1{position:absolute;left:150px;top:28px;margin:0;font-size:40px}
+.note{position:absolute;left:150px;top:1185px;font-size:27px;line-height:1.55;width:1500px}
+body.clean .box,body.clean .g,body.clean .lab,body.clean .n,body.clean h1,body.clean .note,body.clean .guide{display:none}
+body.clean{width:1500px;height:1000px} body.clean .sheet{left:0;top:0;outline:none}
+</style></head><body>
+<h1>30 × 20 HOMELESS HARM STUDENTS — black + red marker</h1>
+<div class="sheet" id="c"></div>
+<div class="note"><b>HOMELESS</b> and <b>STUDENTS:</b> 5" tall × 3" wide, ½" gaps, start 1¼" from left · <b>HARM</b> (red): 5½" tall × 4½" wide, 1" gaps, starts 4½" from left · strokes 1"<br><b>Pencil lines</b> 1¼", 6¼", 7¼", 12¾", 13¾", 18¾" down from top</div>
+<script>
+if(location.search.includes('clean'))document.body.classList.add('clean');
+document.fonts.ready.then(()=>{
+const c=document.getElementById('c'),S=50;
+[1.25,6.25,7.25,12.75,13.75,18.75].forEach(y=>{const d=document.createElement('div');d.className='g';d.style.top=y*S+'px';c.appendChild(d)});
+const fr=v=>{const w=Math.floor(v),f=v-w;return (w?w:'')+(f==.25?'¼':f==.5?'½':f==.75?'¾':'')};
+function line(txt,top,starts,W,h,IW,col){[...txt].forEach((ch,i)=>{const x=starts[i];const w=ch=='I'?IW:W;
+ const P={left:x*S+'px',top:top*S+'px',width:w*S+'px',height:h*S+'px'};
+ const b=document.createElement('div');b.className='box';Object.assign(b.style,P);c.appendChild(b);
+ const L=document.createElement('div');L.className='L';Object.assign(L.style,P);
+ const s=document.createElement('span');s.textContent=ch;if(col)s.style.color=col;s.style.fontSize=(h*S*1.37)+'px';L.appendChild(s);c.appendChild(L);
+ const r=s.getBoundingClientRect();s.style.transform=`scale(${w*S/r.width*0.97},1)`;
+ const n=document.createElement('div');n.className='n';n.textContent=fr(x)+'–'+fr(x+w);
+ Object.assign(n.style,{left:(x*S-30)+'px',width:(w*S+60)+'px',top:((top+h)*S+4)+'px'});c.appendChild(n);});}
+line('HOMELESS',1.25,[1.25,4.75,8.25,11.75,15.25,18.75,22.25,25.75],3,5);
+line('HARM',7.25,[4.5,10,15.5,21],4.5,5.5,1,'#D7141A');
+line('STUDENTS',13.75,[1.25,4.75,8.25,11.75,15.25,18.75,22.25,25.75],3,5);
+const lab=(t,x,y)=>{const d=document.createElement('div');d.className='lab';d.textContent=t;d.style.left=x+'px';d.style.top=y+'px';document.body.appendChild(d)};
+lab('1¼"',92,110+20);lab('5"',105,110+170);lab('1"',110,110+320);lab('5½"',92,110+480);lab('1"',110,110+615);lab('5"',105,110+800);lab('1¼"',92,110+950);
+lab('← 30" →',860,1125);lab('20"',1665,590);
+});
+</script></body></html>

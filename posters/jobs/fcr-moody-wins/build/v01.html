@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+/* Moves: pro colour portrait + serif/grotesk pairing; Kruger statement bar in FCR orange;
+   decision-desk race-call card; B&W "defeated" polaroid as the foil. */
+html,body{margin:0}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(ellipse 60% 55% at 74% 46%,#21406f 0%,#12264a 45%,#0a1630 100%)}
+.p:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 2px,transparent 2px 4px);pointer-events:none}
+.moody{position:absolute;right:-120px;bottom:0;height:1060px;filter:saturate(.92) contrast(1.04) drop-shadow(-30px 0 60px rgba(0,0,0,.45))}
+.seal{position:absolute;left:58px;top:52px;width:128px}
+.kick{position:absolute;left:206px;top:80px;font-family:'InterTight-800';font-size:19px;letter-spacing:.22em;line-height:1.5;color:#c9d3e6}
+.kick b{color:#F0A830;font-weight:800}
+.serif{position:absolute;left:56px;top:226px;font-family:'InstrumentSerif-Italic';font-size:86px;line-height:1;color:#fff}
+.h1{position:absolute;left:52px;top:318px;font-family:'InterTight-800';font-size:136px;line-height:.86;letter-spacing:-5px}
+.h1 span{color:#F9471A;display:block}
+.bar{position:absolute;left:0;top:598px;background:#F9471A;padding:16px 30px 14px 56px;transform:rotate(-2deg);transform-origin:left;
+  font-family:'InterTight-800';font-size:38px;letter-spacing:-.5px;line-height:1.05;text-transform:uppercase;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.bar small{display:block;font-size:20px;letter-spacing:.2em;opacity:.85;margin-bottom:4px}
+.foil{position:absolute;left:62px;top:770px;width:300px;background:#efece6;padding:14px 14px 50px;transform:rotate(-5deg);box-shadow:0 18px 36px rgba(0,0,0,.5)}
+.foil img{width:100%;height:330px;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.15) brightness(.95);display:block}
+.foil .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:'Caveat-700';font-size:30px;color:#222}
+.stamp{position:absolute;left:96px;top:930px;transform:rotate(-14deg);border:7px solid #e0252b;color:#e0252b;border-radius:10px;padding:2px 18px 0;
+  font-family:'ArchivoBlack';font-size:56px;letter-spacing:1px;filter:url(#rough);mix-blend-mode:multiply;background:transparent}
+.call{position:absolute;left:400px;right:56px;bottom:56px;background:rgba(6,14,32,.86);border-top:5px solid #F9471A;padding:18px 24px 16px;backdrop-filter:blur(6px)}
+.call .t{display:flex;justify-content:space-between;font-family:'JetBrainsMono-700';font-size:15px;letter-spacing:.14em;color:#9fb0cc;margin-bottom:12px}
+.call .t b{color:#fff;background:#e0252b;padding:1px 8px}
+.row{display:grid;grid-template-columns:34px 1fr 110px;align-items:center;gap:10px;margin:8px 0;font-family:'InterTight-800';font-size:30px}
+.row .ck{color:#F0A830;font-size:30px}
+.row .pc{text-align:right;font-family:'JetBrainsMono-700';font-size:30px}
+.row .lose{color:#8592aa}
+.meter{grid-column:2/4;height:8px;background:rgba(255,255,255,.08);margin-top:-2px}
+.meter i{display:block;height:100%}
+</style></head><body><div class="p">
+<svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.7 1.7"/><feComposite in="SourceGraphic" operator="in"/></filter></svg>
+
+<img class="moody" src="../assets/cut_moody.png">
+<img class="seal" src="../../../brand/fcr/FCR_DG_seal_transparent.png">
+<div class="kick">FLORIDA COLLEGE REPUBLICANS<br><b>U.S. SENATE · FLORIDA</b></div>
+
+<div class="serif">Congratulations,</div>
+<div class="h1">SENATOR<span>MOODY.</span></div>
+
+<div class="bar"><small>on defeating</small>Communist Angie Nixon</div>
+
+<div class="foil"><img src="../assets/nixon_off.jpg"><div class="cap">Angie Nixon</div></div>
+<div class="stamp">DEFEATED</div>
+
+<div class="call">
+  <div class="t"><span>RACE CALL · AP · NOV 3, 8:36 PM</span><b>CALLED</b></div>
+  <div class="row"><span class="ck">✔</span><span>MOODY (R)</span><span class="pc">50.8%</span></div>
+  <div class="row" style="margin-top:0"><span></span><div class="meter" style="grid-column:2/4"><i style="width:50.8%;background:#F9471A"></i></div></div>
+  <div class="row lose"><span></span><span>NIXON (D)</span><span class="pc">48.1%</span></div>
+  <div class="row" style="margin-top:0"><span></span><div class="meter" style="grid-column:2/4"><i style="width:48.1%;background:#5b6780"></i></div></div>
+</div>
+</div></body></html>

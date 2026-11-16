@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+:root{--blue:#0a2a8f;--ink:#0b0b0b;--paper:#f1ede3;--orange:#FA4616}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+.p{position:relative;width:1080px;height:1920px;background:var(--paper);overflow:hidden}
+.top{position:absolute;left:0;top:0;width:1080px;height:530px;background:var(--blue)}
+.top:after{content:'';position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.4) 4px,transparent 4.6px) 0 0/22px 22px;
+ -webkit-mask:linear-gradient(180deg,transparent 20%,#000 100%)}
+.h{position:absolute;left:64px;top:222px;display:flex;flex-direction:column;gap:14px;font-family:Anton;color:#fff;text-transform:uppercase;line-height:.84;letter-spacing:-.02em;text-shadow:10px 10px 0 var(--ink);z-index:2}
+.sub{position:absolute;left:66px;top:446px;z-index:3;background:var(--orange);color:#fff;font-family:'BarlowCondensed-800';font-size:36px;letter-spacing:.1em;
+ padding:12px 20px 8px;transform:rotate(-2deg);text-transform:uppercase;box-shadow:7px 7px 0 var(--ink)}
+.shield{position:absolute;right:64px;top:250px;width:150px;z-index:2;filter:drop-shadow(6px 6px 0 rgba(0,0,0,.9))}
+.grid{position:absolute;left:56px;top:566px;width:968px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 20px}
+.c{position:relative;background:#fff;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:10px 10px 0}
+.c.w{grid-column:span 2}
+.c.w img{object-position:50% 60%}
+.c.left{background:var(--orange);display:flex;align-items:center;justify-content:center;padding:0;min-height:100%}
+.c.left span{font-family:Anton;font-size:96px;line-height:.86;color:#fff;text-align:center;text-shadow:6px 6px 0 var(--ink)}
+.c img{display:block;width:100%;height:150px;object-fit:cover}
+.c .m{display:flex;justify-content:space-between;align-items:baseline;padding:8px 2px 8px}
+.c .n{font-family:'SpaceMono-700';font-size:22px;letter-spacing:.06em}
+.c .pr{font-family:Anton;font-size:40px;line-height:1}
+.c:nth-child(3n+1){transform:rotate(-1.2deg)}.c:nth-child(3n+2){transform:rotate(.8deg)}.c:nth-child(3n){transform:rotate(-.4deg)}
+.c .tape{position:absolute;top:-16px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(250,70,22,.82);transform:rotate(-3deg)}
+.c .sold{position:absolute;left:50%;top:86px;transform:translate(-50%,-50%) rotate(-14deg);font-family:Anton;font-size:58px;color:#d3202f;border:5px solid #d3202f;padding:0 16px;background:rgba(255,255,255,.85);letter-spacing:.04em}
+.c.is-sold img{filter:grayscale(1) contrast(.8) brightness(1.15)}
+.url{position:absolute;left:0;top:1522px;width:1080px;text-align:center;font-family:Anton;font-size:80px;color:var(--ink);letter-spacing:.005em;text-transform:uppercase}
+.url b{color:var(--orange);font-weight:400}
+.note{position:absolute;left:0;top:1572px;width:1080px;text-align:center;font-family:'SpaceMono-700';font-size:26px;letter-spacing:.14em;color:#333;text-transform:uppercase}
+</style></head><body><div class="p">
+<div class="top"></div>
+<div class="h"><div data-fit="440" style="font-size:200px">10 SIGNS.</div><div data-fit="440" style="font-size:200px">ONE EACH.</div></div>
+<img class="shield" src="../../../brand/ufcr/shield.png">
+<div class="sub">The real ones from the Oct 22 rally</div>
+<div class="grid" id="g"></div>
+<div class="note" style="top:1628px">Tap the link &darr;</div>
+<div class="url">UFCR.ONLINE<b>/</b>SNEAKO</div>
+</div>
+<script>
+// set sold:true as pieces sell, then re-render for an updated story
+const ITEMS=[
+ {f:'banner',n:'THE BANNER',w:1},{f:'sign-1',n:'NO. 1'},
+ {f:'sign-2',n:'NO. 2'},{f:'sign-3',n:'NO. 3'},{f:'sign-4',n:'NO. 4'},
+ {f:'sign-5',n:'NO. 5'},{f:'sign-6',n:'NO. 6'},{f:'sign-7',n:'NO. 7'},
+ {f:'sign-8',n:'NO. 8'},{f:'no-clowns',n:'NO CLOWNS'},{left:1}];
+// pieces sold so far (keep in step with api/_sneako.js); ?sold=a,b adds more for a quick re-render
+const SOLD=['sign-7','sign-8'].concat((new URLSearchParams(location.search).get('sold')||'').split(','));
+const LEFT=ITEMS.filter(i=>i.f&&!SOLD.includes(i.f)).length;
+document.getElementById('g').innerHTML=ITEMS.map(i=>{if(i.left)return `<div class="c left"><span>${LEFT}<br>LEFT</span></div>`;const s=SOLD.includes(i.f);return `<div class="c${i.w?' w':''}${i.f==='no-clowns'?' nc':''}${s?' is-sold':''}"><span class="tape"></span><img src="fx2/sq_${i.f}.jpg">${s?'<span class="sold">SOLD</span>':''}<div class="m"><span class="n">${i.n}</span></div></div>`}).join('');
+</script>
+<script src="../../../engine/poster.js"></script></body></html>

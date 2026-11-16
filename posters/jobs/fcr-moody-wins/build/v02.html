@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+/* Dark/experimental: FCR-orange line-screen portrait on grunge black (UFCR line-screen move),
+   glowing split-channel condensed headline (Illini move), torn halftone scrap + red marker X (punk xerox move). */
+html,body{margin:0;background:#0b0b0c}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:url(fx/ground.png)}
+.p:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 2px,transparent 2px 4px);pointer-events:none;z-index:9}
+.moody{position:absolute;left:40px;top:190px;width:1100px;-webkit-mask:linear-gradient(to bottom,#000 70%,transparent 98%)}
+.h{position:absolute;left:0;right:0;top:44px;text-align:center;font-family:'Anton';font-size:156px;line-height:1;letter-spacing:1px;color:#f4efe9;
+  text-shadow:-4px 0 rgba(255,40,40,.75),4px 0 rgba(40,200,255,.55),0 0 22px rgba(255,255,255,.35);filter:blur(.4px);z-index:3}
+.scrap{position:absolute;left:30px;top:850px;width:560px;transform:rotate(-7deg);filter:drop-shadow(0 16px 26px rgba(0,0,0,.8));z-index:4}
+.scrap img{width:100%;display:block}
+.tape{position:absolute;width:150px;height:40px;background:rgba(232,226,205,.55);z-index:5}
+.x{position:absolute;left:150px;top:900px;width:380px;opacity:.92;z-index:6;mix-blend-mode:normal;filter:url(#rough2)}
+.mark{position:absolute;left:150px;top:1092px;background:#ece6d6;padding:10px 26px 4px;font-family:'PermanentMarker';font-size:46px;line-height:1.02;text-align:center;color:#d81f26;transform:rotate(-7deg);z-index:7;box-shadow:0 6px 14px rgba(0,0,0,.55);letter-spacing:1px}
+.seal{position:absolute;right:42px;bottom:40px;width:112px;z-index:7;opacity:.95}
+</style></head><body><div class="p">
+<svg width="0" height="0" style="position:absolute"><filter id="rough2"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -.9 1.6"/><feComposite in="SourceGraphic" operator="in"/></filter></svg>
+
+<img class="moody" src="fx/moody_ls.png">
+<div class="h">SENATOR MOODY.</div>
+
+<div class="scrap"><img src="fx/nixon_scrap.png"></div>
+<div class="tape" style="left:20px;top:880px;transform:rotate(-38deg)"></div>
+<div class="tape" style="left:470px;top:1160px;transform:rotate(-40deg)"></div>
+<svg class="x" viewBox="0 0 440 400"><path d="M30,40 C140,140 250,250 410,370 M400,30 C300,130 170,250 40,370" stroke="#e3242b" stroke-width="20" fill="none" stroke-linecap="round"/></svg>
+<div class="mark">COMMUNIST<br>DEFEATED.</div>
+
+<img class="seal" src="../../../brand/fcr/FCR_DG_seal_transparent.png">
+</div></body></html>

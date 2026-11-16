@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+/* Original concept: a filled-in "Change of Address" form.
+   Moves: Sobotka (earnest over-specification, office-default sincerity) + UFCR (real sticker, rough print)
+   + Swiss form grid. Handwriting = ballpoint blue, stamp = red. */
+html,body{margin:0}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;color:#141414;
+  background:
+    repeating-linear-gradient(0deg,rgba(60,80,140,.05) 0 1px,transparent 1px 34px),
+    radial-gradient(ellipse at 30% 20%,#fbf5d9,#f1e7bd 70%,#e8dba9);}
+.mono{font-family:'SpaceMono-700';font-size:17px;letter-spacing:.06em;text-transform:uppercase}
+.top{position:absolute;left:56px;right:56px;top:40px;display:flex;justify-content:space-between;border-bottom:3px solid #141414;padding-bottom:12px}
+.perf{position:absolute;left:0;right:0;top:20px;border-top:3px dotted rgba(20,20,20,.35)}
+h1{position:absolute;left:52px;top:92px;margin:0;font-family:'ArchivoBlack';font-weight:400;font-size:126px;line-height:.86;letter-spacing:-5px}
+.issued{position:absolute;right:56px;top:104px;width:196px;height:310px;border:3px solid #141414;text-align:center}
+.issued .mono{display:block;font-size:14px;border-bottom:3px solid #141414;padding:7px 0}
+.issued img{width:140px;margin-top:44px}
+.lead{position:absolute;left:56px;right:56px;top:452px;font-family:'ArchivoNarrow-700';font-size:44px;line-height:1.02;text-transform:uppercase}
+.lead b{background:#141414;color:#f6eec8;padding:0 8px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.grid{position:absolute;left:56px;right:56px;top:576px;display:grid;grid-template-columns:1fr 1fr;border-top:3px solid #141414;border-left:3px solid #141414}
+.f{border-right:3px solid #141414;border-bottom:3px solid #141414;padding:10px 16px 8px;min-height:118px;position:relative}
+.f .lab{font-family:'ArchivoNarrow-700';font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+.f .lab i{font-style:normal;display:inline-block;background:#141414;color:#f4ecc8;width:26px;text-align:center;margin-right:8px}
+.hand{font-family:'Caveat-700';color:#1d3c9c;font-size:58px;line-height:1;margin-top:6px;transform:rotate(-1.2deg);transform-origin:left}
+.wide{grid-column:span 2}
+.strike{position:relative;color:#1d3c9c88}
+.strike:after{content:"";position:absolute;left:-6px;right:-10px;top:52%;height:5px;background:#1d3c9c;border-radius:3px;transform:rotate(-2deg)}
+.box{display:inline-flex;align-items:center;gap:10px;margin-right:26px;font-family:'ArchivoNarrow-700';font-size:30px;text-transform:uppercase;margin-top:12px}
+.box span{width:34px;height:34px;border:3px solid #141414;position:relative}
+.box span:after{content:"✓";position:absolute;left:2px;top:-24px;font-family:'Caveat-700';color:#1d3c9c;font-size:62px}
+.sig{position:absolute;left:56px;top:1210px;width:500px;border-top:3px solid #141414}
+.sig .mono{font-size:14px;margin-top:6px}
+.scrib{position:absolute;left:70px;top:1122px}
+.stamp{position:absolute;left:628px;top:1012px;transform:rotate(-11deg);color:#c8102e;border:9px solid #c8102e;border-radius:14px;padding:6px 26px 2px;text-align:center;filter:url(#rough);opacity:.9;mix-blend-mode:multiply}
+.stamp .a{font-family:'ArchivoBlack';font-size:84px;line-height:.95;letter-spacing:-2px}
+.stamp .b{font-family:'SpaceMono-700';font-size:23px;letter-spacing:.2em;border-top:5px solid #c8102e;padding:6px 0 4px;margin-top:4px}
+.sticker{position:absolute;left:878px;top:548px;width:170px;transform:rotate(14deg);filter:drop-shadow(2px 4px 4px rgba(0,0,0,.28))}
+.foot{position:absolute;left:56px;right:56px;bottom:30px;display:flex;justify-content:space-between;font-size:14px}
+</style></head><body><div class="page">
+<svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45"/><feComposite in="SourceGraphic" operator="in"/></filter></svg>
+
+<div class="perf"></div>
+<div class="top mono"><span>UFCR Form 11-03 &nbsp;·&nbsp; Part 1: Voter copy</span><span>Election Day · Tue. Nov. 3, 2026</span></div>
+
+<h1>CHANGE<br>OF<br>ADDRESS</h1>
+<div class="issued"><span class="mono">Issued by</span><img src="../../../brand/ufcr/shield.png"></div>
+
+<div class="lead"><b>College students can change their voting address at the polls</b></div>
+
+<div class="grid">
+  <div class="f"><div class="lab"><i>1</i>Old address</div><div class="hand"><span class="strike">Mom's house, Tampa</span></div></div>
+  <div class="f"><div class="lab"><i>2</i>Where you live now</div><div class="hand">Gainesville, FL</div></div>
+  <div class="f wide"><div class="lab"><i>3</i>Find your polling place (your new precinct)</div><div class="hand" style="font-size:76px">votealachua.gov</div></div>
+  <div class="f"><div class="lab"><i>4</i>Polls open</div><div class="hand">Today, 7am – 7pm</div></div>
+  <div class="f"><div class="lab"><i>5</i>Bring</div><div class="box"><span></span>Photo ID</div><div class="box"><span></span>Signature</div></div>
+  <div class="f wide" style="min-height:92px"><div class="lab"><i>6</i>Eligibility</div><div class="box"><span></span>Registered to vote anywhere in Florida</div></div>
+</div>
+
+<svg class="scrib" width="420" height="96" viewBox="0 0 420 96"><path d="M8,70 C30,10 46,8 44,58 C42,84 62,30 82,40 C96,48 80,74 104,60 C126,46 128,22 140,40 C150,56 150,70 170,52 C196,28 206,58 230,46 C262,30 270,62 300,50 C330,38 360,44 410,30" fill="none" stroke="#1d3c9c" stroke-width="5" stroke-linecap="round"/></svg>
+<div class="sig"><div class="mono">Signature of voter (that's you)</div></div>
+
+<div class="stamp"><div class="a">VOTE<br>TODAY</div><div class="b">GO GATORS</div></div>
+<img class="sticker" src="fx/ivoted_sticker.png">
+
+<div class="foot mono"><span>UF College Republicans</span><span>Ref. Fla. Stat. § 101.045(2)</span></div>
+</div></body></html>

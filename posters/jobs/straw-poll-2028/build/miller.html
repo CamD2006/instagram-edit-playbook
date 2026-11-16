@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1350px;overflow:hidden;position:relative;background:#f4eedf url(fx/ground.png);color:#111}
+.logo{position:absolute;left:48px;top:40px;width:92px}
+.tag{position:absolute;left:160px;top:52px;background:#111;color:#f4eedf;font:22px 'SpaceMono-700';letter-spacing:6px;padding:11px 18px 9px;transform:rotate(-1.5deg)}
+.q{position:absolute;left:48px;top:150px;width:500px;font:50px/0.98 'Archivo-w125-900';text-transform:uppercase}
+.q b{color:#fa4616}
+.blk{position:absolute;right:48px;top:140px;width:480px;height:610px;background:#fa4616;border:5px solid #111;box-shadow:12px 12px 0 #111;overflow:hidden}
+.blk .dots{position:absolute;inset:0;background-image:radial-gradient(#c8360c 30%,transparent 32%);background-size:18px 18px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+.blk img{position:absolute;left:50%;transform:translateX(-50%);bottom:-20px;height:600px}
+.hero{position:absolute;left:48px;top:385px;width:480px;height:345px;flex-direction:column;align-items:flex-start;justify-content:center;background:#111;color:#f4eedf;border:5px solid #111;box-shadow:12px 12px 0 #fa4616;display:flex;gap:4px;padding:20px 30px}
+.hero .p{font:150px/1 'Anton';margin-bottom:6px;color:#fa4616}
+.hero .s{font:32px/1.04 'Archivo-w125-900';text-transform:uppercase}
+.hero .s small{display:block;font:20px 'SpaceMono-700';letter-spacing:2px;margin-top:12px;white-space:nowrap;color:#f4eedf}
+.bars{position:absolute;left:48px;right:48px;top:785px;display:flex;flex-direction:column;gap:16px}
+.r{display:grid;grid-template-columns:300px 1fr 130px;align-items:center;gap:18px}
+.l{font:30px 'Archivo-w125-900';text-transform:uppercase;white-space:nowrap}
+.t{height:54px;border:5px solid #111;background:#fff;box-shadow:6px 6px 0 #111;position:relative}
+.f{position:absolute;left:0;top:0;bottom:0;background:#111}
+.r.yes .l,.r.yes .pc{color:#fa4616}.r.yes .t{border-color:#fa4616;box-shadow:6px 6px 0 #fa4616}
+.pc{font:56px/1 'Anton';text-align:right}
+.pc i{font:18px 'SpaceMono-700';font-style:normal;letter-spacing:1px;display:block;margin-top:2px}
+.foot{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font:20px 'SpaceMono-700';letter-spacing:3px}
+</style></head><body>
+<img class="logo" src="../assets/ufcr_shield_real.png">
+<div class="tag">STRAW POLL RESULTS</div>
+<div class="q">Will Stephen Miller <b>save</b> the White House?</div>
+<div class="blk"><div class="dots"></div><img src="fx/miller_half.png"></div>
+<div class="hero"><div class="p">0%</div><div class="s">of UFCR attendees<br>say <b style="color:#fa4616">yes.</b><small>0 OF 19 VOTES</small></div></div>
+<div class="bars">
+ <div class="r yes"><div class="l">Yes</div><div class="t"><div class="f" style="width:0%"></div></div><div class="pc">0%<i>0 VOTES</i></div></div>
+ <div class="r"><div class="l">Kind of, yes</div><div class="t"><div class="f" style="width:11%"></div></div><div class="pc">11%<i>2 VOTES</i></div></div>
+ <div class="r"><div class="l">Kind of, no</div><div class="t"><div class="f" style="width:21%"></div></div><div class="pc">21%<i>4 VOTES</i></div></div>
+ <div class="r"><div class="l">No</div><div class="t"><div class="f" style="width:53%"></div></div><div class="pc">53%<i>10 VOTES</i></div></div>
+ <div class="r"><div class="l">Unsure</div><div class="t"><div class="f" style="width:16%;background:repeating-linear-gradient(45deg,#111 0 8px,#fff 8px 16px)"></div></div><div class="pc">16%<i>3 VOTES</i></div></div>
+</div>
+<div class="foot"><span>19 VOTES · LIVE POLL</span><span>PATRIOT.PLUS</span></div>
+</body></html>

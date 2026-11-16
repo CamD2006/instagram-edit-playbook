@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../engine/fonts.css">
+<style>
+body{margin:0;width:1800px;height:1440px;background:#fff;position:relative;overflow:hidden;font-family:'Inter-800'}
+.sheet{position:absolute;left:150px;top:110px;width:1500px;height:1000px;background:#fff;outline:4px solid #111}
+.box{position:absolute;border:2px dashed rgba(0,0,0,.3);box-sizing:border-box}
+.L{position:absolute;display:flex;align-items:center;justify-content:center}
+.L span{color:#111;line-height:1;display:inline-block;transform-origin:center}
+.g{position:absolute;left:0;width:1500px;height:2px;background:rgba(0,0,0,.25)}
+.lab{position:absolute;font-size:24px;color:#222;white-space:nowrap}
+.n{position:absolute;font-size:17px;color:#444;text-align:center}
+h1{position:absolute;left:150px;top:28px;margin:0;font-size:40px}
+.note{position:absolute;left:150px;top:1185px;font-size:27px;line-height:1.55;width:1500px}
+body.clean .box,body.clean .g,body.clean .lab,body.clean .n,body.clean h1,body.clean .note,body.clean .guide{display:none}
+body.clean{width:1500px;height:1000px} body.clean .sheet{left:0;top:0;outline:none}
+</style></head><body>
+<h1>30 × 20 3 MEALS AND A BED — black marker on white · 1 box = 1 letter</h1>
+<div class="sheet" id="c"></div>
+<div class="note"><b>Letters:</b> 5" tall × 3" wide · ½" between letters · 1½" between words · 1" strokes<br><b>Pencil lines</b> 1", 6", 7", 12", 13", 19" down from top · <b>Face:</b> 6" circle centered at 15" across, 16" down (trace a 6" bowl or use a 3" string compass) · eyes ¾" dots at 14" and 16" across, 15" down · smile: curve from 13¼" to 16¾" across at 16½" down, dipping to 17½"</div>
+<script>
+if(location.search.includes('clean'))document.body.classList.add('clean');
+document.fonts.ready.then(()=>{
+const c=document.getElementById('c'),S=50;
+[1,6,7,12,13,19].forEach(y=>{const d=document.createElement('div');d.className='g';d.style.top=y*S+'px';c.appendChild(d)});
+const fr=v=>{const w=Math.floor(v),f=v-w;return (w?w:'')+(f==.25?'¼':f==.5?'½':f==.75?'¾':'')};
+function line(txt,top,starts,w,h){[...txt].forEach((ch,i)=>{const x=starts[i];
+ const P={left:x*S+'px',top:top*S+'px',width:w*S+'px',height:h*S+'px'};
+ const b=document.createElement('div');b.className='box';Object.assign(b.style,P);c.appendChild(b);
+ const L=document.createElement('div');L.className='L';Object.assign(L.style,P);
+ const s=document.createElement('span');s.textContent=ch;s.style.fontSize=(h*S*1.37)+'px';L.appendChild(s);c.appendChild(L);
+ const r=s.getBoundingClientRect();s.style.transform=`scale(${w*S/r.width*0.97},1)`;
+ const n=document.createElement('div');n.className='n';n.textContent=fr(x)+'–'+fr(x+w);
+ Object.assign(n.style,{left:(x*S-20)+'px',width:(w*S+40)+'px',top:((top+h)*S+4)+'px'});c.appendChild(n);});}
+line('3MEALS',1,[4.25,8.75,12.25,15.75,19.25,22.75],3,5);
+line('ANDABED',7,[2,5.5,9,13.5,18,21.5,25],3,5);
+c.insertAdjacentHTML('beforeend',`<svg style="position:absolute;left:0;top:0" width="1500" height="1000" viewBox="0 0 30 20">
+<g class="guide"><line x1="15" y1="12.6" x2="15" y2="19.4" stroke="#c33" stroke-width=".04" stroke-dasharray=".2 .15"/><line x1="11.6" y1="16" x2="18.4" y2="16" stroke="#c33" stroke-width=".04" stroke-dasharray=".2 .15"/></g>
+<circle cx="15" cy="16" r="2.55" fill="none" stroke="#111" stroke-width=".9"/>
+<circle cx="13.9" cy="15.1" r=".42" fill="#111"/><circle cx="16.1" cy="15.1" r=".42" fill="#111"/>
+<path d="M13.2 16.4 Q15 18.5 16.8 16.4" fill="none" stroke="#111" stroke-width=".55" stroke-linecap="round"/></svg>`);
+const lab=(t,x,y)=>{const d=document.createElement('div');d.className='lab';d.textContent=t;d.style.left=x+'px';d.style.top=y+'px';document.body.appendChild(d)};
+lab('1"',110,110+10);lab('5"',105,110+160);lab('1"',110,110+315);lab('5"',105,110+460);lab('1"',110,110+615);lab('6"',105,110+785);lab('1"',110,110+955);
+lab('← 30" →',860,1125);lab('20"',1665,590);
+});
+</script></body></html>
